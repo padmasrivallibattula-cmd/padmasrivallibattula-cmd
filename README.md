@@ -79,7 +79,7 @@ Interested in Cloud Computing, Python Development and DevOps Technologies.
   </a>
   &nbsp;
   <a href="https://my-portfolio-sable-gamma-31.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-0B1F3A?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://padmasrivallibattula-cmd.github.io/My-portfolio/-0B1F3A?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
 </br>
