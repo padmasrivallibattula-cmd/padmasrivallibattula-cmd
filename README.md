@@ -10,7 +10,7 @@ Interested in Cloud Computing, Python Development and DevOps Technologies.
 </div>
 
 ---
-<br>
+
 
 ## About Me
 
@@ -18,8 +18,6 @@ Interested in Cloud Computing, Python Development and DevOps Technologies.
 - ☁️ Interested in Cloud Computing and DevOps Engineering.
 - 💻 Experienced in Python programming and development.
 - 🚀 Exploring cloud infrastructure, automation and distributed systems.
-</br>
-<br>
 
 ## Technical Skills
 
@@ -34,8 +32,6 @@ Interested in Cloud Computing, Python Development and DevOps Technologies.
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=github" height="55" />
 </p>
-</br>
-<br>
 
 ## Currently Learning
 
@@ -46,19 +42,14 @@ Interested in Cloud Computing, Python Development and DevOps Technologies.
   &nbsp;
   <img src="https://img.shields.io/badge/CI%2FCD-0B1F3A?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
- </br>
- <br>
 
 ## Featured Projects
 
 - **[AWS Cloud Projects](https://github.com/padmasrivallibattula-cmd/aws-cloud-projects)** – AWS infrastructure, EC2 and S3 implementations.
 - **[Python Projects](https://github.com/padmasrivallibattula-cmd/Python-projects)** – Python programming and development.
 - **[CareerLens AI](https://github.com/padmasrivallibattula-cmd/CareerLens_AI)** – AI-powered resume analysis and job matching.
- </br>
- <br>
 
 ## Internship Experience
-
 **Infotact Solutions – Project Intern**
 
 - Contributed to MeshWeaver, a Python-based distributed task queue.
@@ -68,19 +59,14 @@ Interested in Cloud Computing, Python Development and DevOps Technologies.
 
 - Worked on an EC2-based web server project using AWS.
 - Gained practical exposure to cloud infrastructure and DevOps concepts.
-
-  </br>
-  <br>
+  
 ## Certifications
 
 - AWS Cloud Practitioner Essentials - AWS Skill Builder
 - Getting started with Devops       - AWS Skill Builder
 - Generative AI                     - Oracle
 - Python Certifications
-
-</br>
-<br>
-
+  
 ## Connect With Me
 
 <p align="left">
