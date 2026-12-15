@@ -78,8 +78,8 @@ Interested in Cloud Computing, Python Development and DevOps Technologies.
     <img src="https://img.shields.io/badge/LinkedIn-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
-  <a href="https://my-portfolio-sable-gamma-31.vercel.app">
-    <img src="https://padmasrivallibattula-cmd.github.io/My-portfolio/-0B1F3A?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
+  <a href="https://padmasrivallibattula-cmd.github.io/My-portfolio/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0B1F3A?style=for-the-badge&logo=githubpages&logoColor=white">
+</a> 
 </p>
 </br>
