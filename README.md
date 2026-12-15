@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi there! 👋 I'm Padma Srivalli
 
-<!--
-**padmasrivallibattula-cmd/padmasrivallibattula-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech Computer Science Engineering Student | 2027
 
-Here are some ideas to get you started:
+☁️ Aspiring Cloud & DevOps Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about cloud computing, automation, Linux and building practical technology solutions. I enjoy learning new tools and working on projects that solve real-world problems.
+
+## 💻 Technical Skills
+
+- **Programming:** Python
+- **Cloud:** AWS
+- **Operating Systems:** Linux
+- **Version Control:** Git, GitHub
+- **DevOps:** Docker, Kubernetes (Learning)
+- **Other Interests:** CI/CD, Infrastructure as Code, Cloud Automation
+
+## 🚀 Featured Projects
+
+- **AWS Cloud Projects:** Practical AWS infrastructure and cloud deployment projects.
+- **MeshWeaver:** Contributed to a decentralized peer-to-peer asynchronous task broker using Python.
+- **CareerLens AI:** AI-powered resume analysis project.
+- **Linux Commands:** Documenting Linux commands and concepts for DevOps learning.
+- **Python Projects:** A collection of Python projects demonstrating programming fundamentals, problem-solving, automation and practical application development. 
+
+## 📜 Certifications
+
+- AWS Cloud practitioner Essentials - AWS Skill Builder
+- Oracle Cloud Infrastructure Generative AI
+- Python Certifications
+- Getting Started with DevOps on AWS – AWS Skill Builder
+
+## 🌱 Currently Learning
+
+- Docker and Kubernetes
+- Jenkins and CI/CD
+- Terraform
+- Advanced Linux and AWS
+
+## 🤝 Connect With Me
+
+- **GitHub:** [padmasrivallibattula-cmd](https://github.com/padmasrivallibattula-cmd)
+- **Portfolio:** [My Portfolio](https://my-portfolio-sable-gamma-31.vercel.app)
+- **LinkedIn:** [www.linkedin.com/in/padmasrivalli-battula-629b16316]
+
+---
+
+⭐ *Always learning, building and improving!* 
